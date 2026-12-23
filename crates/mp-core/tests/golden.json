@@ -1,0 +1,760 @@
+{
+ "normName": [
+  {
+   "in": "  Beyoncé  ",
+   "out": "beyonce"
+  },
+  {
+   "in": "SIGUR RÓS",
+   "out": "sigur ros"
+  },
+  {
+   "in": "Mötley   Crüe",
+   "out": "motley crue"
+  },
+  {
+   "in": "コーヒー",
+   "out": "コヒ"
+  },
+  {
+   "in": "がぎぐ",
+   "out": "かきく"
+  },
+  {
+   "in": "吉田 美奈子",
+   "out": "吉田 美奈子"
+  },
+  {
+   "in": "ＡＢＣ",
+   "out": "ａｂｃ"
+  },
+  {
+   "in": "a^b`c·d",
+   "out": "abcd"
+  },
+  {
+   "in": "İstanbul",
+   "out": "istanbul"
+  },
+  {
+   "in": "Straße",
+   "out": "straße"
+  },
+  {
+   "in": "",
+   "out": ""
+  }
+ ],
+ "parseGenres": [
+  {
+   "in": "R&B, Pop, rock",
+   "out": [
+    "r&b",
+    "pop",
+    "rock"
+   ]
+  },
+  {
+   "in": "Rhythm and Blues; rnb",
+   "out": [
+    "r&b"
+   ]
+  },
+  {
+   "in": "Hip Hop/Rap",
+   "out": [
+    "hip hop/rap"
+   ]
+  },
+  {
+   "in": "OST",
+   "out": [
+    "soundtrack"
+   ]
+  },
+  {
+   "in": "City Pop,citypop",
+   "out": [
+    "city pop"
+   ]
+  },
+  {
+   "in": "psych rock",
+   "out": [
+    "psychedelic rock"
+   ]
+  },
+  {
+   "in": "uk garage",
+   "out": [
+    "uk garage"
+   ]
+  },
+  {
+   "in": "",
+   "out": []
+  }
+ ],
+ "displayGenre": [
+  {
+   "in": "r&b",
+   "out": "R&B"
+  },
+  {
+   "in": "hip-hop",
+   "out": "Hip-Hop"
+  },
+  {
+   "in": "edm",
+   "out": "EDM"
+  },
+  {
+   "in": "drum & bass",
+   "out": "Drum & Bass"
+  },
+  {
+   "in": "singer-songwriter",
+   "out": "Singer-Songwriter"
+  },
+  {
+   "in": "city pop",
+   "out": "City Pop"
+  },
+  {
+   "in": "uk garage",
+   "out": "UK Garage"
+  },
+  {
+   "in": "(x) y/z",
+   "out": "(X) Y/Z"
+  }
+ ],
+ "primaryArtistName": [
+  {
+   "in": "A, B",
+   "out": "A"
+  },
+  {
+   "in": "A feat. B",
+   "out": "A"
+  },
+  {
+   "in": "A ft B",
+   "out": "A"
+  },
+  {
+   "in": "A featuring B",
+   "out": "A"
+  },
+  {
+   "in": "Simon & Garfunkel",
+   "out": "Simon & Garfunkel"
+  },
+  {
+   "in": "AC/DC",
+   "out": "AC/DC"
+  },
+  {
+   "in": "A x B",
+   "out": "A x B"
+  },
+  {
+   "in": "A × B",
+   "out": "A × B"
+  },
+  {
+   "in": "A; B",
+   "out": "A"
+  },
+  {
+   "in": "山下達郎",
+   "out": "山下達郎"
+  },
+  {
+   "in": "竹内 まりや",
+   "out": "竹内 まりや"
+  },
+  {
+   "in": "Taeko Onuki",
+   "out": "Taeko Onuki"
+  },
+  {
+   "in": "",
+   "out": ""
+  }
+ ],
+ "splitArtistCredits": [
+  {
+   "in": "A, B",
+   "out": [
+    "A, B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "A feat. B",
+   "out": [
+    "A feat. B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "A ft B",
+   "out": [
+    "A ft B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "A featuring B",
+   "out": [
+    "A featuring B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "Simon & Garfunkel",
+   "out": [
+    "Simon & Garfunkel",
+    "Simon",
+    "Garfunkel"
+   ]
+  },
+  {
+   "in": "AC/DC",
+   "out": [
+    "AC/DC"
+   ]
+  },
+  {
+   "in": "A x B",
+   "out": [
+    "A x B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "A × B",
+   "out": [
+    "A × B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "A; B",
+   "out": [
+    "A; B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "in": "山下達郎",
+   "out": [
+    "山下達郎"
+   ]
+  },
+  {
+   "in": "竹内 まりや",
+   "out": [
+    "竹内 まりや"
+   ]
+  },
+  {
+   "in": "Taeko Onuki",
+   "out": [
+    "Taeko Onuki"
+   ]
+  },
+  {
+   "in": "",
+   "out": []
+  }
+ ],
+ "resolveArtist": [
+  {
+   "in": "A, B",
+   "out": "a, b"
+  },
+  {
+   "in": "A feat. B",
+   "out": "a feat. b"
+  },
+  {
+   "in": "A ft B",
+   "out": "a ft b"
+  },
+  {
+   "in": "A featuring B",
+   "out": "a featuring b"
+  },
+  {
+   "in": "Simon & Garfunkel",
+   "out": "simon & garfunkel"
+  },
+  {
+   "in": "AC/DC",
+   "out": "ac/dc"
+  },
+  {
+   "in": "A x B",
+   "out": "a x b"
+  },
+  {
+   "in": "A × B",
+   "out": "a × b"
+  },
+  {
+   "in": "A; B",
+   "out": "a; b"
+  },
+  {
+   "in": "山下達郎",
+   "out": "tatsuro yamashita"
+  },
+  {
+   "in": "竹内 まりや",
+   "out": "mariya takeuchi"
+  },
+  {
+   "in": "Taeko Onuki",
+   "out": "taeko ohnuki"
+  },
+  {
+   "in": "",
+   "out": ""
+  }
+ ],
+ "cleanTitleFromFilename": [
+  {
+   "in": "/m/01 - Song.flac",
+   "out": "Song"
+  },
+  {
+   "in": "/m/3) Song.mp3",
+   "out": "Song"
+  },
+  {
+   "in": "/m/007_Bond.m4a",
+   "out": "Bond"
+  },
+  {
+   "in": "/m/1999.mp3",
+   "out": "1999"
+  },
+  {
+   "in": "/m/.hidden",
+   "out": ".hidden"
+  },
+  {
+   "in": "/m/No Ext",
+   "out": "No Ext"
+  },
+  {
+   "in": "/m/12. .opus",
+   "out": "12. "
+  }
+ ],
+ "leadingTrackNo": [
+  {
+   "in": "/m/01 - Song.flac",
+   "out": 1
+  },
+  {
+   "in": "/m/3) Song.mp3",
+   "out": 3
+  },
+  {
+   "in": "/m/007_Bond.m4a",
+   "out": 7
+  },
+  {
+   "in": "/m/1999.mp3",
+   "out": null
+  },
+  {
+   "in": "/m/.hidden",
+   "out": null
+  },
+  {
+   "in": "/m/No Ext",
+   "out": null
+  },
+  {
+   "in": "/m/12. .opus",
+   "out": 12
+  }
+ ],
+ "findDuplicates": {
+  "in": [
+   {
+    "path": "/a/x/01 One.flac",
+    "title": "One",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 200,
+    "size": 30
+   },
+   {
+    "path": "/a/y/01 One.mp3",
+    "title": "one",
+    "artist": "Ann feat. Bo",
+    "album": "Best Of",
+    "duration": 202,
+    "size": 10
+   },
+   {
+    "path": "/a/x/02 Two.flac",
+    "title": "Two",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 180,
+    "size": 20
+   },
+   {
+    "path": "/a/z/Two.flac",
+    "title": "Two",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 195,
+    "size": 25
+   },
+   {
+    "path": "/a/x/03 Three.mp3",
+    "title": "Three",
+    "artist": "山下達郎",
+    "album": "Spacy",
+    "duration": 240,
+    "size": 9
+   },
+   {
+    "path": "/a/y/03 Three.mp3",
+    "title": "Three",
+    "artist": "Tatsuro Yamashita",
+    "album": "Spacy",
+    "duration": 240,
+    "size": 8
+   }
+  ],
+  "out": [
+   {
+    "path": "/a/y/01 One.mp3",
+    "size": 10,
+    "linkedTo": "/a/x/01 One.flac",
+    "title": "one",
+    "artist": "Ann feat. Bo"
+   },
+   {
+    "path": "/a/y/03 Three.mp3",
+    "size": 8,
+    "linkedTo": "/a/x/03 Three.mp3",
+    "title": "Three",
+    "artist": "Tatsuro Yamashita"
+   }
+  ]
+ },
+ "matchMoved": {
+  "unlinked": [
+   {
+    "id": "t_0",
+    "path": "/a/x/01 One.flac",
+    "fp": {
+     "t": "one",
+     "a": "ann",
+     "al": "first",
+     "d": 200
+    },
+    "lastSeen": 0
+   },
+   {
+    "id": "t_1",
+    "path": "/a/y/01 One.mp3",
+    "fp": {
+     "t": "one",
+     "a": "ann",
+     "al": "best of",
+     "d": 202
+    },
+    "lastSeen": 1
+   },
+   {
+    "id": "t_2",
+    "path": "/a/x/02 Two.flac",
+    "fp": {
+     "t": "two",
+     "a": "ann",
+     "al": "first",
+     "d": 180
+    },
+    "lastSeen": 2
+   },
+   {
+    "id": "t_3",
+    "path": "/a/z/Two.flac",
+    "fp": {
+     "t": "two",
+     "a": "ann",
+     "al": "first",
+     "d": 195
+    },
+    "lastSeen": 3
+   },
+   {
+    "id": "t_4",
+    "path": "/a/x/03 Three.mp3",
+    "fp": {
+     "t": "three",
+     "a": "tatsuro yamashita",
+     "al": "spacy",
+     "d": 240
+    },
+    "lastSeen": 4
+   },
+   {
+    "id": "t_5",
+    "path": "/a/y/03 Three.mp3",
+    "fp": {
+     "t": "three",
+     "a": "tatsuro yamashita",
+     "al": "spacy",
+     "d": 240
+    },
+    "lastSeen": 5
+   }
+  ],
+  "newTracks": [
+   {
+    "path": "/b/renamed 0.flac",
+    "title": "One",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 200,
+    "size": 30
+   },
+   {
+    "path": "/b/y/01 One.mp3",
+    "title": "one",
+    "artist": "Ann feat. Bo",
+    "album": "Best Of",
+    "duration": 202,
+    "size": 10
+   },
+   {
+    "path": "/b/renamed 2.flac",
+    "title": "Two",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 180,
+    "size": 20
+   },
+   {
+    "path": "/b/z/Two.flac",
+    "title": "Two",
+    "artist": "Ann",
+    "album": "First",
+    "duration": 195,
+    "size": 25
+   },
+   {
+    "path": "/b/renamed 4.flac",
+    "title": "Three",
+    "artist": "山下達郎",
+    "album": "Spacy",
+    "duration": 240,
+    "size": 9
+   },
+   {
+    "path": "/b/y/03 Three.mp3",
+    "title": "Three",
+    "artist": "Tatsuro Yamashita",
+    "album": "Spacy",
+    "duration": 240,
+    "size": 8
+   }
+  ],
+  "out": [
+   {
+    "id": "t_1",
+    "path": "/b/y/01 One.mp3"
+   },
+   {
+    "id": "t_3",
+    "path": "/b/z/Two.flac"
+   },
+   {
+    "id": "t_4",
+    "path": "/b/y/03 Three.mp3"
+   },
+   {
+    "id": "t_0",
+    "path": "/b/renamed 0.flac"
+   },
+   {
+    "id": "t_2",
+    "path": "/b/renamed 2.flac"
+   },
+   {
+    "id": "t_5",
+    "path": "/b/renamed 4.flac"
+   }
+  ]
+ },
+ "normTitle": [
+  {
+   "in": "Song (Remastered 2011)",
+   "out": "song"
+  },
+  {
+   "in": "Song - Live at X",
+   "out": "song"
+  },
+  {
+   "in": "Song [Radio Edit]",
+   "out": "song"
+  },
+  {
+   "in": "Song feat. Z",
+   "out": "song"
+  },
+  {
+   "in": "Rock & Roll!",
+   "out": "rock and roll"
+  },
+  {
+   "in": "Ünder (Part II)",
+   "out": "under part ii"
+  },
+  {
+   "in": "コーヒー",
+   "out": "コヒ"
+  }
+ ],
+ "normArtist": [
+  {
+   "in": "A & B",
+   "out": "a"
+  },
+  {
+   "in": "A, B",
+   "out": "a"
+  },
+  {
+   "in": "A with B",
+   "out": "a"
+  },
+  {
+   "in": "A feat. B",
+   "out": "a"
+  },
+  {
+   "in": "Ázz",
+   "out": "azz"
+  }
+ ],
+ "stringSim": [
+  {
+   "in": [
+    "kitten",
+    "sitting"
+   ],
+   "out": 0.5714285714285714
+  },
+  {
+   "in": [
+    "",
+    ""
+   ],
+   "out": 1
+  },
+  {
+   "in": [
+    "abc",
+    "abc"
+   ],
+   "out": 1
+  },
+  {
+   "in": [
+    "abc",
+    ""
+   ],
+   "out": 0
+  }
+ ],
+ "isoWeekKey": [
+  {
+   "in": "2025-12-29",
+   "out": "2026-W01"
+  },
+  {
+   "in": "2026-01-01",
+   "out": "2026-W01"
+  },
+  {
+   "in": "2026-12-31",
+   "out": "2026-W53"
+  },
+  {
+   "in": "2027-01-03",
+   "out": "2026-W53"
+  },
+  {
+   "in": "2024-12-30",
+   "out": "2025-W01"
+  }
+ ],
+ "sliderToGain": [
+  {
+   "in": 0,
+   "out": 0
+  },
+  {
+   "in": 0.01,
+   "out": 0.010471285480508996
+  },
+  {
+   "in": 0.25,
+   "out": 0.03162277660168379
+  },
+  {
+   "in": 0.5,
+   "out": 0.1
+  },
+  {
+   "in": 0.75,
+   "out": 0.31622776601683794
+  },
+  {
+   "in": 1,
+   "out": 1
+  }
+ ],
+ "gainToSlider": [
+  {
+   "in": 0,
+   "out": 0
+  },
+  {
+   "in": 0.01,
+   "out": 0
+  },
+  {
+   "in": 0.1,
+   "out": 0.5
+  },
+  {
+   "in": 0.5,
+   "out": 0.8494850021680094
+  },
+  {
+   "in": 1,
+   "out": 1
+  }
+ ]
+}

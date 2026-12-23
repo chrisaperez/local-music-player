@@ -1,0 +1,11 @@
+# Build output
+target/
+
+# macOS
+.DS_Store
+*.log
+
+# Local editor and agent settings
+.claude/
+.vscode/
+.idea/

@@ -1,0 +1,25 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "2.0.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+license = "MIT"
+repository = "https://github.com/chrisaperez/local-music-player"
+
+[profile.dev]
+debug = "line-tables-only"
+
+# Optimised dependencies keep decoding and drawing usable in debug builds, and
+# dropping their debug info keeps target/ small.
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

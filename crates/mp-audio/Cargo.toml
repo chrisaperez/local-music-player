@@ -1,0 +1,20 @@
+[package]
+name = "mp-audio"
+edition = "2024"
+version.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+cpal = "0.18.2"
+crossbeam-channel = "0.5.17"
+mp-core = { path = "../mp-core" }
+rtrb = "0.4.1"
+rubato = "5.1.1"
+symphonia = { version = "0.6.1", features = ["aac", "aiff", "alac", "isomp4", "mp3"] }
+symphonia-adapter-libopus = "0.3.0"
+
+[dev-dependencies]
+tempfile = "3.27.0"

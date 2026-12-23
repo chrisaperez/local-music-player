@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: build-app.sh fills in the two version values marked @...@. -->
+<plist version="1.0">
+<dict>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<!-- The 1.x Electron app was com.chris.localmusicplayer / "Music Player". -->
+	<key>CFBundleIdentifier</key>
+	<string>com.chris.localmusicplayer.native</string>
+	<key>CFBundleName</key>
+	<string>Music Player Native</string>
+	<key>CFBundleDisplayName</key>
+	<string>Music Player Native</string>
+	<key>CFBundleExecutable</key>
+	<string>Music Player Native</string>
+	<key>CFBundleIconFile</key>
+	<string>icon.icns</string>
+	<key>CFBundleShortVersionString</key>
+	<string>@VERSION@</string>
+	<key>CFBundleVersion</key>
+	<string>@VERSION@</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>@MINOS@</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSSupportsAutomaticGraphicsSwitching</key>
+	<true/>
+
+	<!-- Without this macOS keeps large freed blocks resident. The app also
+	     restarts itself with it when started some other way. -->
+	<key>LSEnvironment</key>
+	<dict>
+		<key>MallocLargeCache</key>
+		<string>0</string>
+	</dict>
+
+	<!-- Shown when macOS asks before the app reads these places. -->
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Music Player Native reads the audio files in your Music folder to build your library.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Music Player Native reads audio files you keep in Downloads when you add them to your library.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Music Player Native reads audio files you keep in Documents when you add them to your library.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Music Player Native reads audio files you keep on the Desktop when you add them to your library.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Music Player Native reads audio files on external drives when your library is stored there.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Music Player Native reads audio files on network drives when your library is stored there.</string>
+</dict>
+</plist>

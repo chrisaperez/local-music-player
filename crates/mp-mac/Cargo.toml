@@ -1,0 +1,23 @@
+[package]
+name = "mp-mac"
+edition = "2024"
+version.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+block2 = "0.6.2"
+crossbeam-channel = "0.5.17"
+mp-core = { path = "../mp-core" }
+objc2 = "0.6.5"
+objc2-app-kit = "0.3.2"
+objc2-foundation = "0.3.2"
+raw-window-handle = "0.6.2"
+rfd = "0.18.0"
+souvlaki = "0.9.3"
+trash = "5.4.1"
+
+[dev-dependencies]
+eframe = "0.38.0"
